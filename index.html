@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desparcela</title>
+
+<!-- Fonte Inter [Google Fonts]-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+<!-- Icone Desparcela na Aba do Navegador -->
+    <link rel="icon" href="../images/imagem-gatito-mini-title.png" type="image/png">
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="bg-black text-white font-sans min-h-screen flex flex-col items-center justify-center p-3 sm:p-5">
+
+    <!-- Cartão de Crédito [Fundo do Formulário]-->
+    <main class="bg-[#dcdcdc] text-gray-900 w-full max-w-[760px] min-h-[380px] md:min-h-[395px] rounded-[28px] p-5 md:p-8 relative flex flex-col justify-start gap-6 md:gap-8 shadow-2xl">
+        
+<!-- Logo Desparcela-->
+<header>
+<img src="../images/imagem-logo-desparcela-cartao.png" alt="Logo Desparcela" class="w-60 sm:w-80 md:w-96 max-w-full">
+</header>
+
+        <!-- Formulário -->
+        <div class="w-full max-w-[330px] mt-0 pb-12 md:pb-0">
+            <p class="text-[#7030a0] text-sm mb-3 pl-3">
+                Primeira vez aqui? <a href="#" class="underline font-medium hover:text-purple-900">Cadastre-se</a>
+            </p>
+
+            <form action="#" method="POST" class="flex flex-col gap-3">
+                <input type="text" placeholder="LOGIN" class="w-full border border-gray-500 rounded-full px-4 py-1.5 bg-transparent text-gray-800 placeholder-gray-600 italic text-sm focus:outline-none focus:border-[#7030a0]">
+                
+                <input type="password" placeholder="SENHA" class="w-full border border-gray-500 rounded-full px-4 py-1.5 bg-transparent text-gray-800 placeholder-gray-600 italic text-sm focus:outline-none focus:border-[#7030a0]">
+
+                <div class="flex items-start justify-between mt-2">
+                    <button type="submit" class="bg-[#7030a0] hover:bg-[#592282] text-white font-bold text-lg rounded-full w-52 py-1.5 shadow-md cursor-pointer transition">
+                        ENTRAR
+                    </button>
+                    <a href="#" class="text-[11px] text-gray-700 underline hover:text-black">
+                        Esqueci minha Senha
+                    </a>
+                </div>
+            </form>
+        </div>
+
+        <!-- Bandeira do cartão -->
+        <img src="../images/imagem-bandeira-cartao.png" alt="Bandeira" class="absolute w-16 sm:w-20 md:w-24 bottom-4 right-4 md:bottom-7 md:right-8">
+
+    </main>
+
+    <!-- Frase de impacto -->
+    <div class="w-full text-center mt-5 px-3">
+    <h3 class="text-white text-lg md:text-2xl font-bold italic">
+        Chega de Surpresas na fatura. Assuma o Controle.
+    </h3>
+    <p class="text-white text-xs md:text-sm italic mt-1">
+        Todas as suas parcelas e cartões em um só lugar, sem complicação.
+    </p>
+</div>
+
+</body>
+</html>
